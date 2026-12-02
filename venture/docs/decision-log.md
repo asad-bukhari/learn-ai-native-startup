@@ -1,0 +1,1 @@
+﻿2026-12-02 — Chose Ledger Desk (working name), an AI-native firm that keeps small businesses' accounting books and closes them monthly, serving small shops and retailers, as the venture to build and learn with through the academy.
